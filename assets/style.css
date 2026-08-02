@@ -22,13 +22,18 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
         color:var(--muted);font-weight:600}
 .hero h1{margin:0 0 28px;font-family:var(--serif);font-weight:600;
          font-size:clamp(26px,5.2vw,40px);line-height:1.2;letter-spacing:-.01em}
-.headline{display:inline-block;padding:22px 40px;background:var(--panel);
+.headline{display:inline-block;padding:22px 44px;background:var(--panel);
           border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.ask-label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+           color:var(--muted);font-weight:600;margin-bottom:6px}
 .total{font-family:var(--serif);font-weight:600;color:var(--accent);
-       font-size:clamp(40px,10vw,64px);line-height:1;letter-spacing:-.02em;
+       font-size:clamp(44px,11vw,70px);line-height:1;letter-spacing:-.02em;
        font-variant-numeric:tabular-nums}
-.total-label{margin-top:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-             color:var(--muted);font-weight:600}
+.est{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);
+     display:flex;align-items:baseline;justify-content:center;gap:8px;flex-wrap:wrap}
+.est-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+           font-weight:600}
+.est-val{font-size:15px;font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums}
 .sub{margin:22px 0 0;font-size:17px}
 .sub strong{font-weight:650}
 .freenote,.lotnote{margin:10px auto 0;max-width:52ch;font-size:14px;color:var(--muted)}
