@@ -59,6 +59,8 @@ main{max-width:1240px;margin:0 auto;padding:0 20px 56px}
 .meta{display:flex;flex-direction:column;gap:6px;padding:12px 13px 14px}
 .name{font-size:13.5px;line-height:1.4;font-weight:550;
       display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ed{font-size:10px;font-weight:650;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--muted)}
 .val{font-size:12px;font-weight:650;color:var(--accent);font-variant-numeric:tabular-nums}
 .val.free{color:var(--muted);font-weight:600;letter-spacing:.02em}
 
